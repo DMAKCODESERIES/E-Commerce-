@@ -1,0 +1,73 @@
+.item {
+    width: 100%;
+    max-width: 350px;
+    margin: 15px auto;
+    padding: 10px;
+    box-sizing: border-box;
+    transition: transform 0.4s ease;
+}
+
+.item p {
+    margin: 8px 0;
+}
+
+.item-prices {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.item-price-new {
+    color: #374151;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.item-price-old {
+    color: #8c8c8c;
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: line-through;
+}
+
+.item:hover {
+    transform: scale(1.05);
+}
+
+/* -------------------------
+   RESPONSIVE BREAKPOINTS
+---------------------------- */
+
+/* Tablet (≤ 768px) */
+@media (max-width: 768px) {
+    .item {
+        max-width: 300px;
+        padding: 8px;
+    }
+
+    .item-price-new,
+    .item-price-old {
+        font-size: 16px;
+    }
+}
+
+/* Mobile (≤ 480px) */
+@media (max-width: 480px) {
+    .item {
+        max-width: 90%;
+        padding: 6px;
+    }
+
+    .item p {
+        font-size: 14px;
+    }
+
+    .item-prices {
+        gap: 12px;
+    }
+
+    .item-price-new,
+    .item-price-old {
+        font-size: 15px;
+    }
+}
